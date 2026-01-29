@@ -24,7 +24,10 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 ### 1. You need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🥔 🥕 🌶 🧅 🥒 🧄 ( [potatoes](https://en.wikipedia.org/wiki/Potato), [zucchini](https://en.wikipedia.org/wiki/Zucchini), [okra](https://en.wikipedia.org/wiki/Okra), [peas](https://en.wikipedia.org/wiki/Pea), [carrots](https://en.wikipedia.org/wiki/Carrot), [green beans](https://en.wikipedia.org/wiki/Green_bean), [onions](https://en.wikipedia.org/wiki/Onion), [garlic](https://en.wikipedia.org/wiki/Garlic), [chili pepper](https://en.wikipedia.org/wiki/Chili_pepper), [tomatos](https://en.wikipedia.org/wiki/Tomato), [cucumber](https://en.wikipedia.org/wiki/Cucumber), [lemon](https://en.wikipedia.org/wiki/Lemon) and [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) )
-  - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-vegetarian-recipes)
+
+* [Legumes](https://en.wikipedia.org/wiki/Legume): ( [white beans](https://en.wikipedia.org/wiki/Navy_bean), [red beans](https://en.wikipedia.org/wiki/Kidney_bean), [lentil](https://en.wikipedia.org/wiki/Lentil) and [fava beans](https://en.wikipedia.org/wiki/Vicia_faba) )
+
+* [Samples of vegetarian recipes](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-vegetarian-recipes)
 
 * [The safe way ✅ of cooking eggs 🥚 without having bad smell](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
 
