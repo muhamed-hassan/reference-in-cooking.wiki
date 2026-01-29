@@ -3,7 +3,7 @@
 * [Okra recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Okra-recipe)
 
 * Potatoes
-  - [Mashed potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Mashed-potatoes-recipe)
+  - [Mashed potatoes recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Mashed-potatoes-recipe)
   - [Fried potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Fried-potatoes-recipe)
 
 * [Legumes](https://en.wikipedia.org/wiki/Legume)
