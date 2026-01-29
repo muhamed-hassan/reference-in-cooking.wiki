@@ -31,6 +31,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 * [Salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
 * [Spices](https://en.wikipedia.org/wiki/Spice)
   - What is [seasoning](https://en.wikipedia.org/wiki/Seasoning)?
+    - It's recommended to use [black pepper](https://en.wikipedia.org/wiki/Black_pepper) and [cumin](https://en.wikipedia.org/wiki/Cumin)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Exotic-spices-that-should-be-avoided)
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
 * [Cooking oil](https://en.wikipedia.org/wiki/Sunflower_oil)
