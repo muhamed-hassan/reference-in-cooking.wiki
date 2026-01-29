@@ -1,22 +1,22 @@
 * Soak it for **12 hours** before cooking which means in the day before you're going to cook it.
 
 * Ingredients:
-  - soaked [white beans](https://en.wikipedia.org/wiki/Navy_bean) or [red beans](https://en.wikipedia.org/wiki/Kidney_bean)
-  - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
-  - [ghee](https://en.wikipedia.org/wiki/Ghee)
-  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
-  - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - soaked white beans or red beans
+  - cubes of peeled onions
+  - raw tomato sauce
+  - ghee
+  - salt
+  - black pepper
+  - slices of chili pepper 🌶 **`upon need`** **
   - fill the water by 75% of the pot that insures covering the beans well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
   - it takes **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
+* Can be eaten with rice or bread
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
+* Can be eaten with vegetables salad
 
 ***
 
