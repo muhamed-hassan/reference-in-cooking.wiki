@@ -1,7 +1,7 @@
 * Ingredients:
-  - slices of peeled [potatoes 🥔](https://en.wikipedia.org/wiki/Potato)
-  - [ghee](https://en.wikipedia.org/wiki/Ghee)
-  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
+  - slices of peeled potatoes
+  - ghee
+  - salt
   - fill the water by 75% of the pot that insures covering the potatoes well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
@@ -9,18 +9,18 @@
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
-  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell
+  - add some cumin to avoid losing its good smell
   - **`OR`**
-  - prepare the tomato sauce 🍅 (cook it well on `medium heat level` based on your personal preferences):
-    - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
-    - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
-    - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  - prepare the tomato sauce (cook it well on `medium heat level` based on your personal preferences):
+    - raw tomato sauce
+    - cubes of peeled garlic
+    - black pepper
 
 * Mash the potatoes well
 
-* Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
+* Can be eaten with bread
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
+* Can be eaten with vegetables salad
 
 ***
 ***
