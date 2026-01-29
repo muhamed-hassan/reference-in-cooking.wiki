@@ -70,7 +70,9 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 Samples of [gas stove](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Gas-stove).
 
-Samples of [dining tables](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Dining-tables)
+Samples of [dining tables](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Dining-tables).
+
+Samples of [grocery bags](https://en.wikipedia.org/wiki/Shopping_bag).
 
 ***
 ***
@@ -103,14 +105,6 @@ After mastering the basic level of cooking, you can level yourself up a bit in c
 
 [Recommended list of deserts 🥞 🍪 🍰 🍩](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recommended-deserts).
 
-***
-***
-
-# Sample of [grocery bags](https://en.wikipedia.org/wiki/Shopping_bag):
-
-![Shopping-Bag_1000x1000_IMG_4121](https://github.com/user-attachments/assets/9f6144ef-95ac-41d5-8e88-915d832c721d)
-
-![download](https://github.com/user-attachments/assets/ec119ba2-de85-4072-8185-97c849d5834a)
 
 ***
 ***
