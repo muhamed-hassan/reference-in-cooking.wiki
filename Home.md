@@ -27,7 +27,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 * [Legumes](https://en.wikipedia.org/wiki/Legume): ( [white beans](https://en.wikipedia.org/wiki/Navy_bean), [red beans](https://en.wikipedia.org/wiki/Kidney_bean), [lentil](https://en.wikipedia.org/wiki/Lentil) and [fava beans](https://en.wikipedia.org/wiki/Vicia_faba) )
 
-* [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Meats-section)
+* [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Meat-and-poultry-section)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Uneatable-meats)
 
 * [Salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
@@ -58,6 +58,8 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 * [Samples of vegetarian recipes](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-vegetarian-recipes)
 
 * [The safe way ✅ of cooking eggs 🥚 without having bad smell](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
+
+* [Cooking any kind of meat 🥩 or poultry 🍗](https://github.com/muhamed-hassan/self-care/wiki/Sample-meat-or-poultry-recipe)
 
 * Side dishes:
   - [vegetables salad](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Vegetables-salad)
