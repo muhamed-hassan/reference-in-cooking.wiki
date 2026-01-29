@@ -1,4 +1,4 @@
-# Samples of dining tables to eat on it unlike the countryside savage dogs who eat as animals on the floor:
+# Dining tables to be used unlike the countryside savage dogs who eat as animals on the floor:
 
 It's recommended to cover the dinning table using the **`tablecloth`**. Note that it's washable to keep the table itself clean.
 
