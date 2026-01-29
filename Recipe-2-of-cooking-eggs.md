@@ -38,3 +38,7 @@
 # Eating tools:
 
 ![vitblecka-plate-white](https://github.com/user-attachments/assets/987e395e-4132-4341-856d-0896e56c0aa3)
+
+![CAL23B-Stanley-Rogers-Albany-Table-Fork-Loose-RS-HR_1920x](https://github.com/user-attachments/assets/0ce80068-6b46-4ebb-8534-7669964af20e)
+
+![gastronomy-plain-dinner-knife-dinner-knives-3673-15-B](https://github.com/user-attachments/assets/e06c1774-99bb-43c5-adad-466b7d4002f7)
