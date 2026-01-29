@@ -10,7 +10,7 @@
 
 ***
 
-# [Caution 🛡](https://github.com/muhamed-hassan/self-care/wiki/Nasty-examples-about-eating-raw-egg-and-boiled-ones):
+# [Caution 🛡](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Nasty-examples-about-eating-raw-egg-and-boiled-ones):
 
 **`DO NOT`** ⚠ 🚫 ❌ boil the eggs or fry it without being well cooked to avoid the fucken bad smell or having [salmonella](https://en.wikipedia.org/wiki/Salmonella) into your body 🤒 🤮 🤢.
 
@@ -19,7 +19,7 @@
 
 # Recommended recipes:
 
-* [Recipe 1](https://github.com/muhamed-hassan/self-care/wiki/Recipe-1-of-cooking-eggs)
+* [Recipe 1](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-1-of-cooking-eggs)
 
-* [Recipe 2](https://github.com/muhamed-hassan/self-care/wiki/Recipe-2-of-cooking-eggs)
+* [Recipe 2](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-2-of-cooking-eggs)
 
