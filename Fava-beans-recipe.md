@@ -1,4 +1,4 @@
-# Cooking raw cooked [fava beans](https://en.wikipedia.org/wiki/Vicia_faba):
+# Cooking raw cooked fava beans:
 
 * Prepare the tomatoes sauce:
   - Ingredients:
