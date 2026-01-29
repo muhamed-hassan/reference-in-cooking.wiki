@@ -1,12 +1,12 @@
 # Ingredients:
   * [tahini](https://en.wikipedia.org/wiki/Tahini)
-  * cubes of [cucumber](https://en.wikipedia.org/wiki/Cucumber)
-  * cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
-  * cubes of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  * [salt](https://en.wikipedia.org/wiki/Salt)
-  * [cumin](https://en.wikipedia.org/wiki/Cumin)
-  * squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  * cubes of cucumber
+  * cubes of peeled garlic
+  * salt
+  * cumin
+  * squeeze some lemon or lime based on your preference
   * add some water 💧
+  * cubes of chili pepper 🌶 **`upon need`** **
 
 Mix them well together.
 
