@@ -15,3 +15,13 @@
 ***
 
 # Dried ones:
+
+![Chile-de-arbol-dried-in-a-bowl-1536x1024](https://github.com/user-attachments/assets/10dd1fcd-de12-4844-90fe-1239b60ece85)
+
+![Dried-sweet-Nora-peppers_Westlandpeppers-2-scaled](https://github.com/user-attachments/assets/58a27abf-dfb0-47f5-bf15-8a7a51c3e2fe)
+
+![Dried-sweet-pimientos_Westlandpeppers-2-scaled](https://github.com/user-attachments/assets/a1cc7daa-f504-4eaa-a31b-994c1c754f86)
+
+![Mexican-dry-Peppers-10-1152x1536](https://github.com/user-attachments/assets/03f0d6a8-a891-4b85-b6f6-a8cd743cfe86)
+
+![Ristra-dried-guindilla_Westlandpeppers-1-scaled](https://github.com/user-attachments/assets/3b9f6446-a473-4494-a244-f891af9ba600)
