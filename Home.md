@@ -59,7 +59,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 * [The safe way ✅ of cooking eggs 🥚 without having bad smell](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
 
-* [Cooking any kind of meat 🥩 or poultry 🍗](https://github.com/muhamed-hassan/self-care/wiki/Sample-meat-or-poultry-recipe)
+* [Cooking any kind of meat 🥩 or poultry 🍗](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-meat-or-poultry-recipe)
 
 * Side dishes:
   - [vegetables salad](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Vegetables-salad)
