@@ -4,7 +4,7 @@
   - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   - [ghee](https://en.wikipedia.org/wiki/Ghee)
-  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
+  - [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
   - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
   - fill the water by 75% of the pot that insures covering the zucchini well
 
@@ -12,13 +12,13 @@
   - it takes around **1 hour** on fire 🔥.
   - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
-* Can be eaten with [rice](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
+* Can be eaten with [rice](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-of-rice-recipe) or [bread](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Different-types-of-bread)
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad)
+* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Vegetables-salad)
 
 ***
 
-**`Hint:`** [You can turn this recipe into non vegan one as well if you would like](https://github.com/muhamed-hassan/self-care/wiki/Turning-vegan-recipe-into-non-vegan-one).
+**`Hint:`** [You can turn this recipe into non vegan one as well if you would like](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Turning-vegan-recipe-into-non-vegan-one).
 
 ***
 ***
