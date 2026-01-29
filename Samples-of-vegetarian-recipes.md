@@ -1,4 +1,4 @@
-* [Zucchini recipe](https://github.com/muhamed-hassan/self-care/wiki/Zucchini-recipe)
+* [Zucchini recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Zucchini-recipe)
 
 * [Okra recipe](https://github.com/muhamed-hassan/self-care/wiki/Okra-recipe)
 
