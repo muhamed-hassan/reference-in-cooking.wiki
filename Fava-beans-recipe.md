@@ -1,24 +1,24 @@
 # Cooking raw cooked [fava beans](https://en.wikipedia.org/wiki/Vicia_faba):
 
-* Prepare the tomato sauce 🍅:
+* Prepare the tomatoes sauce:
   - Ingredients:
-    - cubes of peeled [onions 🧅](https://en.wikipedia.org/wiki/Onion) or [garlic 🧄](https://en.wikipedia.org/wiki/Garlic)
-    - [ghee](https://en.wikipedia.org/wiki/Ghee)
-    - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
-    - cubes of [tomato 🍅](https://en.wikipedia.org/wiki/Tomato)
-    - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
+    - cubes of peeled onions or garlic
+    - ghee
+    - salt
+    - raw tomatoes sauce
+    - slices of chili pepper 🌶 **`upon need`** **
   - Cook it on a `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
     - cook it well based on your personal preference.
     - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
 * Finalization:
-  - add the cooked tomato sauce 🍅 to the raw cooked fava beans, then mash it well.
-  - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference.
-  - add some [cumin](https://en.wikipedia.org/wiki/Cumin) to avoid losing its good smell.
+  - add the cooked tomato sauce to the raw cooked fava beans, then mash it well.
+  - squeeze some lemon or lime based on your preference.
+  - add some cumin to avoid losing its good smell.
 
-* It is eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread).
+* It is eaten with bread.
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad).
+* Can be eaten with vegetables salad or tahini salad.
 
 ***
 ***
