@@ -4,11 +4,11 @@ Dice the vegetables into small eatable pieces, then mix them together as below.
 
 # Ingredients: 
 
-**`Recommended vegetables:`** [Tomatoes](https://en.wikipedia.org/wiki/Tomato), [cucumbers](https://en.wikipedia.org/wiki/Cucumber), [carrots](https://en.wikipedia.org/wiki/Carrot), [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)), and [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) upon need.
+**`Recommended vegetables:`** Tomatoes, cucumbers, carrots, lemon or lime, and chili pepper 🌶 upon need.
 
 # Seasoning: 
 
-[Salt](https://github.com/muhamed-hassan/self-care/wiki/Salt), and [cumin](https://en.wikipedia.org/wiki/Cumin)
+Salt, and cumin
 
 ***
 ***
