@@ -1,4 +1,4 @@
-# [How to reach pastry shops in your town?](https://github.com/muhamed-hassan/self-care/wiki/How-to-reach-pastry-shops-in-your-town%3F)
+# [How to reach pastry shops in your town?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/How-to-reach-pastry-shops-in-your-town%3F)
 
 ![Chewy-Brownies-Thumbnail-scaled](https://github.com/user-attachments/assets/680ddc7b-754f-4a22-95c0-3343d98652fd)
 
