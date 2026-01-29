@@ -74,8 +74,6 @@ Samples of [dining tables](https://github.com/muhamed-hassan/reference-in-cookin
 
 Samples of [grocery bags](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Grocery-bags).
 
-Samples of [food preparation table](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Food-preparation-table).
-
 ***
 ***
 ***
