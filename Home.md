@@ -2,7 +2,7 @@
 
 ***
 
-# [How to do shopping 🛒 from the grocery stores?](https://github.com/muhamed-hassan/self-care/wiki/Shopping-from-the-grocery-stores)
+# [How to do shopping 🛒 from the grocery stores?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Shopping-from-the-grocery-stores)
 
 ***
 
@@ -10,38 +10,38 @@ Quantity of ingredients is based on your personal preference.
 
 ***
 
-**`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/self-care/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-pasta-recipes)) + (vegetables OR grains as lentil) + (meat or poultry if any)
+**`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-pasta-recipes)) + (vegetables OR grains as lentil) + (meat or poultry if any)
 
 What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 
 ***
 ***
 
-Before you start cooking, prepare the raw materials (diced or sliced washed vegetables, washed meat or poultry if any, washed rice, ..., etc) in a separate [bowls](https://github.com/muhamed-hassan/self-care/wiki/Preparation-bowls) before moving them to the final cooking pot, casserole, ..., etc.
+Before you start cooking, prepare the raw materials (diced or sliced washed vegetables, washed meat or poultry if any, washed rice, ..., etc) in a separate [bowls](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Preparation-bowls) before moving them to the final cooking pot, casserole, ..., etc.
 
 ***
 
 ### 1. You need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🥔 🥕 🌶
-  - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-vegetarian-recipes)
-* [The safe way ✅ of cooking eggs 🥚 without having bad smell](https://github.com/muhamed-hassan/self-care/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
-* [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/self-care/wiki/Meats-section)
-  - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/self-care/wiki/Uneatable-meats)
-* [Salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
+  - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-vegetarian-recipes)
+* [The safe way ✅ of cooking eggs 🥚 without having bad smell](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
+* [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Meats-section)
+  - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Uneatable-meats)
+* [Salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
 * [Spices](https://en.wikipedia.org/wiki/Spice)
   - What is [seasoning](https://en.wikipedia.org/wiki/Seasoning)?
-  - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/self-care/wiki/Exotic-spices-that-should-be-avoided)
+  - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Exotic-spices-that-should-be-avoided)
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
 * [Cooking oil](https://en.wikipedia.org/wiki/Sunflower_oil)
-  - [Various methods in using oil during frying](https://github.com/muhamed-hassan/self-care/wiki/Various-methods-in-using-oil-during-frying)
+  - [Various methods in using oil during frying](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Various-methods-in-using-oil-during-frying)
 * [Ghee](https://en.wikipedia.org/wiki/Ghee)
 
 ### 2. The `next phase` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
 
 ### 3. The `next phase` is using fire 🔥 through [gas-stove](https://en.wikipedia.org/wiki/Gas_stove) to cook the meal properly.
 
-* If you have such kind of gas-stove as below ✅, then no need for such [toys ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/self-care/wiki/Cooking-toys).
+* If you have such kind of gas-stove as below ✅, then no need for such [toys ☠ 💩 🏳️‍🌈 🛡 ⚠ 🚫 ❌](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Cooking-toys).
 
 ***
 ***
@@ -78,7 +78,7 @@ To get the best cooking experience, just follow [KISS](https://en.wikipedia.org/
 
 You have to wash vegetables, fruits, meats and similar things **before eating or cooking** using `running clean water` to avoid diseases as [typhoid](https://en.wikipedia.org/wiki/Typhoid_fever) or [ascaris](https://en.wikipedia.org/wiki/Ascaris_lumbricoides) besides quick-body-bad-smell as the bad smell of sweat ❌ and periodical issues in stomach as undesirable [locked-in gases](https://en.wikipedia.org/wiki/Flatulence) 💨 🤢 🤮, because these raw vegetables and fruits will be rotten if you washed them then saved them for long time whether in fridge or in kitchen without using them directly in cooking. Despite that meats shall be cleaned first then prepared in eatable pieces then they shall be stored in freezer using small plastic bags.
 
-[How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/self-care/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
+[How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
 
 Grains packs (lentil for instance) should be stored in a dry place that have no moisture as vegetables and fruits.
 
@@ -89,9 +89,9 @@ After mastering the basic level of cooking, you can level yourself up a bit in c
 ***
 ***
 
-[Suggested list of eatable fruits 🍇 🍌 🥭 🍎 🍑](https://github.com/muhamed-hassan/self-care/wiki/Suggested-fruits) during breakfast or dinner.
+[Suggested list of eatable fruits 🍇 🍌 🥭 🍎 🍑](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Suggested-fruits) during breakfast or dinner.
 
-[Recommended list of deserts 🥞 🍪 🍰 🍩](https://github.com/muhamed-hassan/self-care/wiki/Recommended-deserts).
+[Recommended list of deserts 🥞 🍪 🍰 🍩](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recommended-deserts).
 
 ***
 ***
@@ -118,4 +118,4 @@ It's recommended to cover the dinning table using the **`tablecloth`**. Note tha
 ***
 ***
 
-# [How to buy kitchenware?](https://github.com/muhamed-hassan/self-care/wiki/How-to-buy-kitchenware)
+# [How to buy kitchenware?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/How-to-buy-kitchenware)
