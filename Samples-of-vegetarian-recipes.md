@@ -1,6 +1,6 @@
 * [Zucchini recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Zucchini-recipe)
 
-* [Okra recipe](https://github.com/muhamed-hassan/self-care/wiki/Okra-recipe)
+* [Okra recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Okra-recipe)
 
 * Potatoes
   - [Mashed potatoes recipe](https://github.com/muhamed-hassan/self-care/wiki/Mashed-potatoes-recipe)
