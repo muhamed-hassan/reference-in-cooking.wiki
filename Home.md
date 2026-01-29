@@ -10,7 +10,7 @@ Quantity of ingredients is based on your personal preference.
 
 ***
 
-**`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-pasta-recipes)) + (vegetables OR grains as lentil) + (meat or poultry if any)
+**`Optimal balanced meal consists of:`** ([rice 🍚](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-of-rice-recipe), OR [bread 🍞 🥖](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Different-types-of-bread), OR [pasta](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-pasta-recipes)) + (vegetables OR legumes) + (meat or poultry if any)
 
 What is [**cooking**](https://en.wikipedia.org/wiki/Cooking)?
 
@@ -24,18 +24,30 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 ### 1. You need to know the raw materials you're about to combine ➕ to make an eatable meal 🍽 💯 ✅.
 
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) 🍋 🍅 🥔 🥕 🌶
+  - [potatoes](https://en.wikipedia.org/wiki/Potato), [zucchini](https://en.wikipedia.org/wiki/Zucchini), [okra](https://en.wikipedia.org/wiki/Okra), [peas](https://en.wikipedia.org/wiki/Pea), [carrots](https://en.wikipedia.org/wiki/Carrot), [green beans](https://en.wikipedia.org/wiki/Green_bean), [onions](https://en.wikipedia.org/wiki/Onion), [garlic](https://en.wikipedia.org/wiki/Garlic), [chili pepper](https://en.wikipedia.org/wiki/Chili_pepper), [tomatos](https://en.wikipedia.org/wiki/Tomato), [cucumber](https://en.wikipedia.org/wiki/Cucumber), [lemon](https://en.wikipedia.org/wiki/Lemon) and [lime](https://en.wikipedia.org/wiki/Lime_(fruit))
   - [Samples of vegetarian recipes](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-vegetarian-recipes)
+
 * [The safe way ✅ of cooking eggs 🥚 without having bad smell](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
+
 * [Meat or poultry 🍖 🍗 🥩](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Meats-section)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [processed meats](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Uneatable-meats)
+
+* Side dishes:
+  - [vegetables salad](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Vegetables-salad)
+  - [tahini salad](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Tahini-salad)
+
 * [Salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
+
 * [Spices](https://en.wikipedia.org/wiki/Spice)
   - What is [seasoning](https://en.wikipedia.org/wiki/Seasoning)?
     - It's recommended to use [black pepper](https://en.wikipedia.org/wiki/Black_pepper) and [cumin](https://en.wikipedia.org/wiki/Cumin)
   - Keep away 🛡 ⚠ ⛔ 🚫 ❌ from [exotic spices](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Exotic-spices-that-should-be-avoided)
+
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
+
 * [Cooking oil](https://en.wikipedia.org/wiki/Sunflower_oil)
   - [Various methods in using oil during frying](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Various-methods-in-using-oil-during-frying)
+
 * [Ghee](https://en.wikipedia.org/wiki/Ghee)
 
 ### 2. The `next phase` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
