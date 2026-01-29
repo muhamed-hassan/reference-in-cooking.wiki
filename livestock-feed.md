@@ -6,13 +6,13 @@
 
 # Watch out 🛡 ⚠ 🚫 ❌ for your own health from the below unsafe food ☠:
 
-* [Shitty 💩 vegetables](https://github.com/muhamed-hassan/self-care/wiki/Bad-vegetables)
+* [Shitty 💩 vegetables](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Bad-vegetables)
 
-* [Shitty 💩 fruits](https://github.com/muhamed-hassan/self-care/wiki/Bad-fruits)
+* [Shitty 💩 fruits](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Bad-fruits)
 
-* [Shitty 💩 broth](https://github.com/muhamed-hassan/self-care/wiki/Bad-broth)
+* [Shitty 💩 broth](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Bad-broth)
 
-* [Other bullshit 💩 of non‐sense food](https://github.com/muhamed-hassan/self-care/wiki/Other-bullshit-of-non%E2%80%90sense-food)
+* [Other bullshit 💩 of non‐sense food](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Other-bullshit-of-non%E2%80%90sense-food)
 
 ***
 ***
