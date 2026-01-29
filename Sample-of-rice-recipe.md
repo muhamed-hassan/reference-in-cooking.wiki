@@ -4,7 +4,7 @@
 
 * washed rice
 * [ghee](https://en.wikipedia.org/wiki/Ghee)
-* [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
+* [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
 * hot water that covers the rice well in the pot
 
 You have to cook it using `low heat level` till it becomes well cooked.
@@ -46,6 +46,6 @@ You have to cook it using `low heat level` till it becomes well cooked.
 
 # Another rice recipes:
 
-* [Rice with vermicelli recipe](https://github.com/muhamed-hassan/self-care/wiki/Rice-with-vermicelli-recipe) 
+* [Rice with vermicelli recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Rice-with-vermicelli-recipe) 
 
-* Unusual type of rice called [basmati](https://github.com/muhamed-hassan/self-care/wiki/Basmati-rice) can be tried if you want
+* Unusual type of rice called [basmati](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Basmati-rice) can be tried if you want
