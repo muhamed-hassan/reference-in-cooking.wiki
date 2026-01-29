@@ -1,11 +1,11 @@
 * Ingredients:
-  - slices of [zucchini](https://en.wikipedia.org/wiki/Zucchini)
-  - cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion)
-  - slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  - raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
+  - slices of zucchini
+  - cubes of peeled onions
+  - raw tomatoes sauce
   - ghee
   - salt
   - black pepper
+  - slices of chili pepper 🌶 **`upon need`** **
   - fill the water by 75% of the pot that insures covering the zucchini well
 
 * Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
@@ -14,7 +14,7 @@
 
 * Can be eaten with rice or bread
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Vegetables-salad)
+* Can be eaten with vegetables salad
 
 ***
 
