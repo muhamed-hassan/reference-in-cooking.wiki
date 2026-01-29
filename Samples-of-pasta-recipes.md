@@ -8,7 +8,7 @@
     - raw [tomato 🍅](https://en.wikipedia.org/wiki/Tomato) sauce
     - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
     - [ghee](https://en.wikipedia.org/wiki/Ghee)
-    - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
+    - [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
     - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 * mix both cooked pasta with the cooked tomato sauce
@@ -18,12 +18,12 @@
 Prepare the ground-meat as below before being added to the pasta later.
 
 ### Ingredients: `it takes around 1 hour on fire 🔥`
-  * [`ground-meat`](https://github.com/muhamed-hassan/self-care/wiki/Meats-section#ground)
+  * [`ground-meat`](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Meats-section#ground)
   * cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
   * slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
   * raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
   * [ghee](https://en.wikipedia.org/wiki/Ghee)
-  * [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
+  * [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
   * [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 ***
@@ -37,7 +37,7 @@ Make sure the cooking-water is get dried well via [evaporation](https://en.wikip
 
 * fill the pot with water till it reaches the pasta's level
 
-* add [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt) and [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+* add [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt) and [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 * cook it on `low heat level`
 
