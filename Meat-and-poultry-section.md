@@ -8,8 +8,6 @@ Good taste came from well cleaning using running water beside using fresh vegeta
 
 Approximate cooking time on fire is **2 hours** with observation, to disjoint the meat tissues well using proper degree of heat.
 
-[**`Example`** on cooking any kind of the below meat or poultry.](https://github.com/muhamed-hassan/self-care/wiki/Sample-meat-or-poultry-recipe)
-
 # `FYA / FYI:`
 
 There is a [spread misconception](https://github.com/muhamed-hassan/self-care/wiki/Misconception-about-buying-meat-or-poultry) about buying / eating meat or poultry. 
