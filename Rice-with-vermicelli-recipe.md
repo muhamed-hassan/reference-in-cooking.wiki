@@ -7,7 +7,7 @@
 * washed rice
 * [vermicelli](https://en.m.wikipedia.org/wiki/Vermicelli)
 * [ghee](https://en.wikipedia.org/wiki/Ghee)
-* [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
+* [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
 * hot water that covers the rice well in the pot
 
 Fry the rice and the vermicelli well using the ghee on `medium heat level` till the rice become dark yellow a bit before adding the hot water.
