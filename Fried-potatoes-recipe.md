@@ -1,14 +1,12 @@
 * Ingredients:
   - cleaned potatoes via running water
-  - [salt](https://github.com/muhamed-hassan/self-care/wiki/Salt)
-  - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
 
 * Finalization:
-  - sprinkle some of salt and black pepper over the fried potatoes 
+  - sprinkle some salt and black pepper over the fried potatoes 
 
-* Can be eaten with [bread](https://github.com/muhamed-hassan/self-care/wiki/Different-types-of-bread)
+* Can be eaten with bread
 
-* Can be eaten with [vegetables salad](https://github.com/muhamed-hassan/self-care/wiki/Vegetables-salad) or [tahini salad](https://github.com/muhamed-hassan/self-care/wiki/Tahini-salad)
+* Can be eaten with vegetables salad or tahini salad
 
 ***
 ***
