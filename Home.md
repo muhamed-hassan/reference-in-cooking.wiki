@@ -68,6 +68,10 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 ***
 ***
 
+[Guide to chili pepper 🌶](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Guide-to-chili-pepper).
+
+***
+
 Samples of [gas stove](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Gas-stove).
 
 Samples of [dining tables](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Dining-tables).
