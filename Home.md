@@ -72,7 +72,7 @@ Samples of [gas stove](https://github.com/muhamed-hassan/reference-in-cooking/wi
 
 Samples of [dining tables](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Dining-tables).
 
-Samples of [grocery bags](https://en.wikipedia.org/wiki/Shopping_bag).
+Samples of [grocery bags](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Grocery-bags).
 
 ***
 ***
