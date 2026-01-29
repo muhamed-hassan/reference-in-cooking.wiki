@@ -25,7 +25,7 @@
 
 ***
 
-# [Breading](https://github.com/muhamed-hassan/self-care/wiki/Breading) the strips of chicken breast with raw breadcrumbs, then add the breaded strips of chicken breast into a clean tray
+# Breading the strips of chicken breast with raw breadcrumbs, then add the breaded strips of chicken breast into a clean tray
 
 ***
 
