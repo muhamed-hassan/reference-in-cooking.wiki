@@ -1,5 +1,5 @@
 * Ingredients:
-  - pieces of meat or poultry on top of the [casserole](https://github.com/muhamed-hassan/self-care/wiki/Samples-of-casseroles) after mixing them well with the ingredients 
+  - pieces of meat or poultry on top of the [casserole](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-casseroles) after mixing them well with the ingredients 
   - slices of peeled potatoes
   - slices of peeled onions
   - raw tomato sauce
