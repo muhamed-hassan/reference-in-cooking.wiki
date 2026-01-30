@@ -70,7 +70,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 [Guide to chili pepper 🌶](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Guide-to-chili-pepper).
 
-[How to get hot water easily?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Electric-water-kettle).
+[How to get hot water easily?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Electric-water-kettle)
 
 ***
 
