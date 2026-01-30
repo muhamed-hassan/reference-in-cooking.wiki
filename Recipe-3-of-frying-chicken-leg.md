@@ -27,7 +27,7 @@
 
 # Fry it using [deep frying technique](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Various-methods-in-using-oil-during-frying):
 
-![shutterstock_1901071801](https://github.com/user-attachments/assets/4cae8cd4-3878-4a24-a199-683d365c43e0)
+![fried-chicken-drumsticks-16](https://github.com/user-attachments/assets/42acd1dc-85bb-4c35-8e91-8f562e135bff)
 
 ***
 
