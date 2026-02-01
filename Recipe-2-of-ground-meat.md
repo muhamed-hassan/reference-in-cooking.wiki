@@ -1,7 +1,6 @@
 * Preparing the ground meat:
   - Ingredients:
     - ground-meat
-    - cubes of peeled onions
     - raw tomatoes sauce
     - ghee
     - salt
