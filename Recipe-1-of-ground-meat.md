@@ -1,7 +1,7 @@
 * Ingredients:
   - ground-meat
   - cubes of peeled potatoes
-  - cubes of peeled onions
+  - cubes of peeled onions or peeled garlic
   - raw tomatoes sauce
   - ghee
   - salt
