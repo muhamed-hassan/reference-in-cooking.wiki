@@ -44,6 +44,8 @@
 
 # Blue cheese (roquefort):
 
+![roquefortgc](https://github.com/user-attachments/assets/5bb094be-9e06-4e0a-9972-0925c1d12902)
+
 ![Blue cheese (roquefort)](https://github.com/user-attachments/assets/cdc1a3c4-b4f2-4f23-8e29-d4dd2c0d0e99)
 
 ***
