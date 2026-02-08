@@ -52,4 +52,6 @@
 
 # Cheddar cheese:
 
+![cheddar-cheese-taste-test-cheapism-wilder-shaw-1626x1220](https://github.com/user-attachments/assets/ef09c97e-c3a4-4a48-b0d8-a2e75d604622)
+
 ![cheddar cheese](https://github.com/user-attachments/assets/46ee9139-5ed8-45eb-9560-af12fe8da169)
