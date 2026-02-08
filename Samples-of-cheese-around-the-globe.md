@@ -24,6 +24,10 @@
 
 # Parmesan reggiano cheese:
 
+![Italian-Parmigiano-Reggiano-Medium-Fat-Hard-Cheese](https://github.com/user-attachments/assets/c2f9bb71-68ee-42be-ab4d-487f7295c42b)
+
+![ParmClassic_Wedge_Front_Shopify_1520x1520_GrdBkgrnd_2023_1000x](https://github.com/user-attachments/assets/64c9d846-aea7-4713-bbfa-089df9370c4a)
+
 ![parmesan reggiano cheese](https://github.com/user-attachments/assets/62d9362c-e7f5-493d-bdc5-7e217a87010e)
 
 ***
