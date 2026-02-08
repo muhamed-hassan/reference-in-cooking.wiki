@@ -16,6 +16,8 @@
 
 # Mozzarella cheese:
 
+![3900238-1-galbani-mozzarella-cheese-225g-s_1800x1800](https://github.com/user-attachments/assets/3680a77d-50df-4ae7-9567-dfabb3db33e0)
+
 ![mozzarella cheese](https://github.com/user-attachments/assets/394e115c-24fb-4e52-a613-ae448c7287f5)
 
 ***
