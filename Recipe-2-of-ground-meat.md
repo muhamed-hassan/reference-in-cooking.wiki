@@ -6,6 +6,7 @@
     - salt
     - black pepper
     - slices of chili pepper 🌶 **`upon need`** **
+    - [cubes of cheese 🧀](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-cheese-around-the-globe) **`upon need`** **
   - Cook it on `medium heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
     - it takes around **1 hour** on fire 🔥.
     - make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
