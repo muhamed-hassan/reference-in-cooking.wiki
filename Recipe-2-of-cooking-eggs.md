@@ -6,6 +6,7 @@
   - wheat flour
   - eggs 🥚
   - slices of chili pepper 🌶 **`upon need`** **
+  - [cubes of cheese 🧀](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-cheese-around-the-globe) **`upon need`** **
 
 * Mix the ingredients together well in a separate bowl.
 
