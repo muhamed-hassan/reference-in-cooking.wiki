@@ -72,6 +72,8 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 [How to get hot water easily?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Electric-water-kettle)
 
+[Samples of cheese 🧀 around the globe 🌎](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-cheese-around-the-globe)
+
 ***
 
 Samples of [gas stove](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Gas-stove).
