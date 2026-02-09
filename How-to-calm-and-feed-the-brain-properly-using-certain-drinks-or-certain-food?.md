@@ -1,3 +1,17 @@
+First of all, do not forget to:
+
+* hydrate your body well with clean water 
+
+* breath fresh clean air
+
+* eat balanced meals
+
+* maintain good mental and physical health
+  - maintain your personal boundaries 🛡️ ✅ with countryside savage dogs ☠️ well
+  - do not let mother fuckers ☠️ steal your energy 🔋 in non-sense bullshit 💩
+
+***
+
 # Hot drinks:
 
 ## Coffee:
