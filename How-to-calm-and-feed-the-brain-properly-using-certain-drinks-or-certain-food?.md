@@ -4,7 +4,7 @@
 
 ![Tipos_de_molido-256737](https://github.com/user-attachments/assets/926db2e6-b981-4bee-b959-3d3bbf7f2bb4)
 
-### 1. Espresso:
+### 1. Espresso classic:
 
 ![0183396](https://github.com/user-attachments/assets/a23aa850-dbb2-417b-997e-88b2036461b1)
 
@@ -12,7 +12,7 @@
 
 ![TOH-espresso-GettyImages-1291298315-JVcrop](https://github.com/user-attachments/assets/2d52a860-431b-4892-9217-268eb7fc1cde)
 
-### 2. Turkish coffee:
+### 2. Turkish coffee (plain without spices):
 
 ![turk-kahvesi-nasil-yapilir-kahvebi](https://github.com/user-attachments/assets/fa88b49b-5c1d-470e-9041-4e45ac3a1468)
 
@@ -28,4 +28,10 @@
 
 ![Kari_ceramics_handmade_pottery_all_ceramic_mugs](https://github.com/user-attachments/assets/f456d9e0-0b74-444e-84ee-8f5ed97206c1)
 
+## Nescafe classic (3x1):
 
+### With sugar based on your personal preference:
+
+![ms-sugar-getty-cfed0662acca49f7b6e52c593767dfb9](https://github.com/user-attachments/assets/85697804-9854-4bc4-b811-bf553b900020)
+
+***
