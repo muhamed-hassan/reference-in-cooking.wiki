@@ -30,6 +30,12 @@
 
 ## Nescafe (3x1):
 
+![nescafe3in124_2048x](https://github.com/user-attachments/assets/c7608ccb-e863-4d4a-bb90-7e353bc9c812)
+
+![GFM-102360-2_1024x](https://github.com/user-attachments/assets/2ac37ac2-f25f-42f2-81b7-9041c2d0e1d4)
+
+![Nescafe](https://github.com/user-attachments/assets/b3f2b0a8-fdf9-41b2-83f1-abc881f79b9f)
+
 ### With sugar based on your personal preference:
 
 ![ms-sugar-getty-cfed0662acca49f7b6e52c593767dfb9](https://github.com/user-attachments/assets/85697804-9854-4bc4-b811-bf553b900020)
