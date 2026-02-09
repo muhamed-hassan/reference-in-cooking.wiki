@@ -41,3 +41,13 @@
 ![ms-sugar-getty-cfed0662acca49f7b6e52c593767dfb9](https://github.com/user-attachments/assets/85697804-9854-4bc4-b811-bf553b900020)
 
 ***
+
+# Cold drinks:
+
+## Pepsi:
+
+## Coca Cola:
+
+## Pineapple juice:
+
+## Apple juice:
