@@ -1,1 +1,15 @@
-TODO
+# Hot drinks:
+
+## Coffee:
+
+![Tipos_de_molido-256737](https://github.com/user-attachments/assets/926db2e6-b981-4bee-b959-3d3bbf7f2bb4)
+
+### 1. Espresso:
+
+![0183396](https://github.com/user-attachments/assets/a23aa850-dbb2-417b-997e-88b2036461b1)
+
+![Moka_Pot_MasteryHow_to_Avoid_Burnt_Coffee_and_Achieve_Espresso-Like_Crema_at_Home](https://github.com/user-attachments/assets/05854099-b836-4dd1-98d3-6eaaaf37b83e)
+
+![TOH-espresso-GettyImages-1291298315-JVcrop](https://github.com/user-attachments/assets/2d52a860-431b-4892-9217-268eb7fc1cde)
+
+### 2. Turkish coffee:
