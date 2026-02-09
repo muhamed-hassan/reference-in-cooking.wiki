@@ -4,7 +4,7 @@
 
 ![Tipos_de_molido-256737](https://github.com/user-attachments/assets/926db2e6-b981-4bee-b959-3d3bbf7f2bb4)
 
-### 1. Espresso classic:
+### 1. Espresso:
 
 ![0183396](https://github.com/user-attachments/assets/a23aa850-dbb2-417b-997e-88b2036461b1)
 
@@ -28,7 +28,7 @@
 
 ![Kari_ceramics_handmade_pottery_all_ceramic_mugs](https://github.com/user-attachments/assets/f456d9e0-0b74-444e-84ee-8f5ed97206c1)
 
-## Nescafe classic (3x1):
+## Nescafe (3x1):
 
 ### With sugar based on your personal preference:
 
