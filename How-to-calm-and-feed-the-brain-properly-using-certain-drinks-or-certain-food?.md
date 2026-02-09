@@ -46,8 +46,16 @@
 
 ## Pepsi:
 
+![3818_main](https://github.com/user-attachments/assets/7a4b4635-6cf2-4883-b35b-162b94e7da99)
+
 ## Coca Cola:
+
+![P2-5449000054227_T1](https://github.com/user-attachments/assets/c2288c24-f8a5-4f94-985a-defdc6a23fb8)
 
 ## Pineapple juice:
 
+![5000382124061](https://github.com/user-attachments/assets/f41ec9e9-310d-49be-95df-5bfca0f9ef23)
+
 ## Apple juice:
+
+![marketing-view-center_2](https://github.com/user-attachments/assets/5a524964-2e38-41ef-bb9f-c6c17a4ba540)
