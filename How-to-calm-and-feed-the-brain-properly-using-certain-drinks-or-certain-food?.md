@@ -65,4 +65,12 @@
 
 # Chocolate:
 
+![GettyImages-522735736](https://github.com/user-attachments/assets/fe90fab1-539b-4df1-af12-256ba42386de)
+
+![Quest-Chocolate-Protein-Brownies-by-Quest-Bake-Shop-56g-Packet_1200x](https://github.com/user-attachments/assets/47ec7644-6fe9-4e67-bb0b-fb4f8961214e)
+
+![8e9ea157-eadf-4a00-a3c2-4e15a81c4b75](https://github.com/user-attachments/assets/bac7b4a0-c9e0-42d9-817b-ad10959430ed)
+
+![684fcf66810598b63f6915b2](https://github.com/user-attachments/assets/0d01c347-64b3-4f6c-bb71-88d2ef694b82)
+
 # Nuts:
