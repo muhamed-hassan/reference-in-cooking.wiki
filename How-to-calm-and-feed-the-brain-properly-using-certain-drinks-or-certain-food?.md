@@ -19,3 +19,13 @@
 ![kurukahveci-mehmet-efendi-turkish-coffee-500g-1764-oz-ated-coffee-rich-aroma-and-bold](https://github.com/user-attachments/assets/a810c85b-5098-42e0-ac17-1d6bcf73135a)
 
 ## Tea:
+
+![The-Best-Electric-Kettle-11042018_V1](https://github.com/user-attachments/assets/be3b9c38-dbf6-4b16-b5a4-cef912bb0432)
+
+![b4665c191b34baf3d0e0fa45dfdd3d1d](https://github.com/user-attachments/assets/f2a4f51e-c933-4759-a8cb-50489f7f1110)
+
+![88_Lipton-Yellow-Label-Black-Tea](https://github.com/user-attachments/assets/d918a36b-0c9b-4ff8-abd2-448a1bf7b9a0)
+
+![Kari_ceramics_handmade_pottery_all_ceramic_mugs](https://github.com/user-attachments/assets/f456d9e0-0b74-444e-84ee-8f5ed97206c1)
+
+
