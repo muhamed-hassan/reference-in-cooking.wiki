@@ -29,3 +29,8 @@
 ![arish-cheese-1](https://github.com/user-attachments/assets/fc69c5a6-d390-4bfc-9f8d-89370b4ab570)
 
 ![bowl-of-molasses-with-a-spoon](https://github.com/user-attachments/assets/5f18dbbd-8301-4f34-be95-448a93dd68ba)
+
+![Coconut_Palm_s_Power_Desiccated_Coconut_Delights](https://github.com/user-attachments/assets/472e0db4-a757-4dd7-9d52-02ca3cb36847)
+
+![GettyImages-1369342441-0161ad60444b4580a50809ea9c4905ac](https://github.com/user-attachments/assets/f925aefd-ce01-4484-b1c8-a4368c7f76b1)
+
