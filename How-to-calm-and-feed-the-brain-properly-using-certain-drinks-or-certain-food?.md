@@ -50,6 +50,16 @@ First of all, do not forget to:
 
 ![Nescafe](https://github.com/user-attachments/assets/b3f2b0a8-fdf9-41b2-83f1-abc881f79b9f)
 
+## Cocoa with milk:
+
+![277fd162468255 5a912c351f766](https://github.com/user-attachments/assets/448d2572-2e78-44c5-bfe0-bd8d35c2480e)
+
+![Glass_of_milk](https://github.com/user-attachments/assets/bc55bcf6-c6df-46fd-89d8-c14ff8bdff2e)
+
+![Polyphenol_Rich_Cocoa_Bag__40703](https://github.com/user-attachments/assets/91001f98-f888-4672-9469-4bd36aae8b92)
+
+![belgian-hot-chocolate-recipe-drink](https://github.com/user-attachments/assets/4f8e614d-0a60-4c6a-ac36-fb8583ec55e5)
+
 ### With sugar based on your personal preference:
 
 ![ms-sugar-getty-cfed0662acca49f7b6e52c593767dfb9](https://github.com/user-attachments/assets/85697804-9854-4bc4-b811-bf553b900020)
