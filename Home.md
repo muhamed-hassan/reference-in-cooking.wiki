@@ -84,6 +84,12 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 [How to calm and feed the brain 🧠 properly ✅ 👌 👍 using certain drinks ☕ 🥤 🧃 or certain food 🍫?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/How-to-calm-and-feed-the-brain-properly-using-certain-drinks-or-certain-food%3F)
 
+[How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
+
+Grains packs (lentil for instance) should be stored in a dry place that have no moisture as vegetables and fruits.
+
+After mastering the basic level of cooking, you can level yourself up a bit in cooking by adding more complexity to the recipes. Try the traditional recipes at your home country or another one for instance. You can check [world traditional recipes](https://en.wikipedia.org/wiki/List_of_cuisines).
+
 ***
 
 Samples of [gas stove](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Gas-stove).
@@ -108,14 +114,6 @@ To get the best cooking experience, just follow [KISS](https://en.wikipedia.org/
 
 You have to wash vegetables, fruits, meats and similar things **before eating or cooking** using `running clean water` to avoid diseases as [typhoid](https://en.wikipedia.org/wiki/Typhoid_fever) or [ascaris](https://en.wikipedia.org/wiki/Ascaris_lumbricoides) besides quick-body-bad-smell as the bad smell of sweat ❌ and periodical issues in stomach as undesirable [locked-in gases](https://en.wikipedia.org/wiki/Flatulence) 💨 🤢 🤮, because these raw vegetables and fruits will be rotten if you washed them then saved them for long time whether in fridge or in kitchen without using them directly in cooking. Despite that meats shall be cleaned first then prepared in eatable pieces then they shall be stored in freezer using small plastic bags.
 
-[How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
-
-Grains packs (lentil for instance) should be stored in a dry place that have no moisture as vegetables and fruits.
-
-After mastering the basic level of cooking, you can level yourself up a bit in cooking by adding more complexity to the recipes. Try the traditional recipes at your home country or another one for instance.
-
-[List of world cuisines](https://en.wikipedia.org/wiki/List_of_cuisines)
-
 ### What is [malnutrition](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Malnutrition)?
   * Occurs because of consuming [livestock feed ☠](https://github.com/muhamed-hassan/reference-in-cooking/wiki/livestock-feed).
 
@@ -125,7 +123,6 @@ After mastering the basic level of cooking, you can level yourself up a bit in c
 [Suggested list of eatable fruits 🍇 🍌 🥭 🍎 🍑](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Suggested-fruits) during breakfast or dinner.
 
 [Recommended list of deserts 🥞 🍪 🍰 🍩](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recommended-deserts).
-
 
 ***
 ***
