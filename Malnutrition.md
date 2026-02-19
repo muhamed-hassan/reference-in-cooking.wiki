@@ -17,3 +17,8 @@
 ![food-wastage-](https://github.com/user-attachments/assets/d0c36c8c-f842-4c8d-9a4e-779042b4b417)
 
 ![Moldy+Bread](https://github.com/user-attachments/assets/3523e46e-7148-4ffb-be29-76410fb2422b)
+
+***
+
+![danger-sign-with-skull-and-crossbones-warning-symbol-in-red-and-black-vector](https://github.com/user-attachments/assets/5bcc367e-a3be-49bd-bd60-8780155ec503)
+
