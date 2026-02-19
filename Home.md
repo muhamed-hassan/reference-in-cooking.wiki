@@ -108,9 +108,6 @@ To get the best cooking experience, just follow [KISS](https://en.wikipedia.org/
 
 You have to wash vegetables, fruits, meats and similar things **before eating or cooking** using `running clean water` to avoid diseases as [typhoid](https://en.wikipedia.org/wiki/Typhoid_fever) or [ascaris](https://en.wikipedia.org/wiki/Ascaris_lumbricoides) besides quick-body-bad-smell as the bad smell of sweat ❌ and periodical issues in stomach as undesirable [locked-in gases](https://en.wikipedia.org/wiki/Flatulence) 💨 🤢 🤮, because these raw vegetables and fruits will be rotten if you washed them then saved them for long time whether in fridge or in kitchen without using them directly in cooking. Despite that meats shall be cleaned first then prepared in eatable pieces then they shall be stored in freezer using small plastic bags.
 
-What is [malnutrition](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Malnutrition)?
-  - Occurs because of consuming [livestock feed ☠](https://github.com/muhamed-hassan/reference-in-cooking/wiki/livestock-feed).
-
 [How to save raw vegetables and fruits in the kitchen safely?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Saving-vegetables-and-fruits-outside-the-fridge-safely)
 
 Grains packs (lentil for instance) should be stored in a dry place that have no moisture as vegetables and fruits.
@@ -118,6 +115,9 @@ Grains packs (lentil for instance) should be stored in a dry place that have no 
 After mastering the basic level of cooking, you can level yourself up a bit in cooking by adding more complexity to the recipes. Try the traditional recipes at your home country or another one for instance.
 
 [List of world cuisines](https://en.wikipedia.org/wiki/List_of_cuisines)
+
+### What is [malnutrition](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Malnutrition)?
+  * Occurs because of consuming [livestock feed ☠](https://github.com/muhamed-hassan/reference-in-cooking/wiki/livestock-feed).
 
 ***
 ***
