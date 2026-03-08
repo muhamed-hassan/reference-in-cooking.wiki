@@ -10,6 +10,7 @@ Can be used along with fried potatoes.
 
 Can be used along with fried chicken.
 
+![marketing-view-color-front_content-hub](https://github.com/user-attachments/assets/9d1f71e8-a646-40bd-863d-2de51c4152fc)
 
 ***
 
