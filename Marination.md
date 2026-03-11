@@ -2,7 +2,7 @@
 
 ***
 
-# Samples of marinated food:
+# Samples of marinated food: ⚠ 🚫 ❌
 
 ![chicken-marinade-ideas](https://github.com/user-attachments/assets/783f11af-7e41-4c06-b31f-a7ee5af435d0)
 
