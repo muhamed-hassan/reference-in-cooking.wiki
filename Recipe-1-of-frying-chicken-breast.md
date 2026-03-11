@@ -25,7 +25,7 @@
 
 ***
 
-# [Breading](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Breading) the strips of chicken breast with wheat flour, then add the breaded strips of chicken breast into a clean tray
+# [Bread](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Breading) the strips of chicken breast with wheat flour, then add the breaded strips of chicken breast into a clean tray
 
 ***
 
