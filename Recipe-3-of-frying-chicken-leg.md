@@ -1,6 +1,6 @@
 * Ingredients:
   - cleaned skinless chicken leg via running water
-  - breadcrumbs or wheat flour
+  - wheat flour
   - salt
   - black pepper
 
@@ -21,7 +21,7 @@
 
 ***
 
-# [Breading](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Breading) the chicken leg with breadcrumbs or wheat flour based on your personal preference, then add the breaded chicken leg into a clean tray
+# [Bread](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Breading) the chicken leg with wheat flour, then add the breaded chicken leg into a clean tray
 
 ***
 
