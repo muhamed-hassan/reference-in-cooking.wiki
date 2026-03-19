@@ -1,6 +1,6 @@
 # Cream cheese:
 
-![1280px-Philly_cream_cheese](https://github.com/user-attachments/assets/0f50333f-8438-416c-8908-8b3b050bf9cb)
+![marketing-view-color-front_content-hub](https://github.com/user-attachments/assets/ba69cc37-2164-4a9a-b410-c73423c2ab91)
 
 ![cream cheese](https://github.com/user-attachments/assets/4321e4c3-1fb7-4dbe-96ff-e041b4af2c10)
 
