@@ -40,7 +40,7 @@
 
 ***
 
-# Blue cheese (roquefort):
+# Blue cheese (Roquefort, Gorgonzola, Blue Stilton, Danablu, Cabrales, Cambozola, ...):
 
 ![roquefortgc](https://github.com/user-attachments/assets/5bb094be-9e06-4e0a-9972-0925c1d12902)
 
