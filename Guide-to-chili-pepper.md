@@ -25,3 +25,19 @@
 ![Mexican-dry-Peppers-10-1152x1536](https://github.com/user-attachments/assets/03f0d6a8-a891-4b85-b6f6-a8cd743cfe86)
 
 ![Ristra-dried-guindilla_Westlandpeppers-1-scaled](https://github.com/user-attachments/assets/3b9f6446-a473-4494-a244-f891af9ba600)
+
+***
+
+# Chili paste jars:
+
+![chilli_chutney_webpage](https://github.com/user-attachments/assets/e2307bfd-140a-4a18-9637-35146b3f2256)
+
+![Mexicanchillipasteminijar_1024x1024](https://github.com/user-attachments/assets/f89fa553-bb68-4254-9380-47dfeb921895)
+
+![Piccalilli_Chilli_Silly_2000x](https://github.com/user-attachments/assets/a33bee21-06f7-4b29-a5c4-28ef13990825)
+
+![Seggiano_Chilli_Paste_DSCF6113](https://github.com/user-attachments/assets/f2884946-3ec1-49fd-8d14-64c8c5c24830)
+
+![DSF-CHILLI-PASTA-SAUCE-FRONT_1200x1200](https://github.com/user-attachments/assets/984da36d-70ba-4560-a98b-3841cb49f9c5)
+
+
