@@ -94,8 +94,6 @@ After mastering the basic level of cooking, you can level yourself up a bit in c
 
 ***
 
-Samples of [gas stove](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Gas-stove).
-
 Samples of [dining tables](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Dining-tables).
 
 Samples of [grocery bags](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Grocery-bags).
