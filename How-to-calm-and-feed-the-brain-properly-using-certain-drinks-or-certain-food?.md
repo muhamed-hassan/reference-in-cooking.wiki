@@ -68,17 +68,9 @@ First of all, do not forget to:
 
 # Cold drinks:
 
-## Pepsi:
-
-![3818_main](https://github.com/user-attachments/assets/7a4b4635-6cf2-4883-b35b-162b94e7da99)
-
 ## Coca Cola:
 
 ![P2-5449000054227_T1](https://github.com/user-attachments/assets/c2288c24-f8a5-4f94-985a-defdc6a23fb8)
-
-## Pineapple juice:
-
-![5000382124061](https://github.com/user-attachments/assets/f41ec9e9-310d-49be-95df-5bfca0f9ef23)
 
 ## Apple juice:
 
