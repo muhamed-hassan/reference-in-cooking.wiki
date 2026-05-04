@@ -89,7 +89,7 @@ First of all, do not forget to:
 
 ![684fcf66810598b63f6915b2](https://github.com/user-attachments/assets/0d01c347-64b3-4f6c-bb71-88d2ef694b82)
 
-# Salted nuts (Almonds, Walnuts, Cashews, Peanuts, Hazelnuts, Pecans):
+# Salted nuts (Almonds, Walnuts, Cashews, Peanuts, Hazelnuts):
 
 ![OvenBakedMixedNuts](https://github.com/user-attachments/assets/b217086e-0195-42a7-9c8e-5429912c5292)
 
