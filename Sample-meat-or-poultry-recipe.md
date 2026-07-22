@@ -7,9 +7,7 @@
   - [Recipe 4](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-4-of-ground-meat)
 
 * Chicken
-  - [Recipe 1](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-1-of-frying-chicken-breast)
-  - [Recipe 2](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-2-of-cooking-chicken-breast)
-  - [Recipe 3](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-3-of-frying-chicken-leg)
+  - [Recipe 1](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-1-of-cooking-chicken-breast)
 
 ***
 
