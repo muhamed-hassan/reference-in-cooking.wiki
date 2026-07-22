@@ -4,7 +4,7 @@
   - soaked white beans or red beans
   - cubes of peeled onions
   - raw tomato sauce
-  - ghee
+  - 1 spoon of ghee
   - salt
   - black pepper
   - slices of chili pepper 🌶 **`upon need`** **
