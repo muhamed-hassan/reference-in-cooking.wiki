@@ -1,9 +1,9 @@
 * Ingredients:
-  - pieces of meat or poultry on top of the [casserole](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-casseroles) after mixing them well with the ingredients 
+  - pieces of meat or poultry on top of the casserole after mixing them well with the ingredients 
   - slices of peeled potatoes
   - slices of peeled onions or peeled garlic
   - raw tomato sauce
-  - ghee in a liquid state
+  - 1 spoon of ghee
   - salt
   - black pepper
   - slices of chili pepper 🌶 **`upon need`** **
