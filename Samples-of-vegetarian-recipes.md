@@ -2,10 +2,6 @@
 
 * [Okra recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Okra-recipe)
 
-* Potatoes
-  - [Mashed potatoes recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Mashed-potatoes-recipe)
-  - [Fried potatoes recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Fried-potatoes-recipe)
-
 * [Peas recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Peas-recipe)
 
 * [Green beans recipe](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Green-beans-recipe)
