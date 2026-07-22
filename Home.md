@@ -47,9 +47,6 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
 
-* [Cooking oil](https://en.wikipedia.org/wiki/Sunflower_oil)
-  - [Various methods in using oil during frying](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Various-methods-in-using-oil-during-frying)
-
 * [Ghee](https://en.wikipedia.org/wiki/Ghee)
 
 ### 2. The `next phase` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
