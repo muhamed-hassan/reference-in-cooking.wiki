@@ -3,8 +3,8 @@
 # [Basmati](https://en.wikipedia.org/wiki/Basmati): **`it takes around 20 minutes on fire 🔥`**
 
 * washed rice
-* [ghee](https://en.wikipedia.org/wiki/Ghee)
-* [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
+* 1 spoon of ghee
+* salt
 * hot water that covers the rice well in the pot
 
 You have to cook it using `low heat level` till it becomes well cooked.
