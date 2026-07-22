@@ -3,7 +3,7 @@
   - cubes of peeled potatoes
   - cubes of peeled onions or peeled garlic
   - raw tomatoes sauce
-  - ghee
+  - 1 spoon of ghee
   - salt
   - black pepper
   - slices of chili pepper 🌶 **`upon need`** **
