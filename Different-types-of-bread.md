@@ -16,6 +16,3 @@
 ***
 
 ![serrated-knife-2048px-0085](https://github.com/user-attachments/assets/395d889d-a8df-485b-9bde-1d1516f0d350)
-
-![Waldorf-Turkey-Pitas-Recipe-Turkey-Waldorf-Pita-Easy-Turkey-Pitas-3](https://github.com/user-attachments/assets/6bfd1014-442b-46ac-a4fe-e57e8e881c1e)
-
