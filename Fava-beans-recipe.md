@@ -3,7 +3,7 @@
 * Prepare the tomatoes sauce:
   - Ingredients:
     - cubes of peeled onions or garlic
-    - ghee
+    - 1 spoon of ghee
     - salt
     - raw tomatoes sauce
     - slices of chili pepper 🌶 **`upon need`** **
