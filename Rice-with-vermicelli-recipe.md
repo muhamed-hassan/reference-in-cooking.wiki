@@ -2,12 +2,12 @@
 
 ![vermicelli-pasta-texture-background-traditional-italian-food](https://github.com/user-attachments/assets/038173b9-5a9e-402b-b345-400fd78058a4)
 
-# [Rice](https://en.wikipedia.org/wiki/Rice): **`it takes around 30 minutes on fire 🔥`**
+# Rice: **`it takes around 30 minutes on fire 🔥`**
 
 * washed rice
-* [vermicelli](https://en.m.wikipedia.org/wiki/Vermicelli)
-* [ghee](https://en.wikipedia.org/wiki/Ghee)
-* [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
+* vermicelli
+* 1 spoon of ghee
+* salt
 * hot water that covers the rice well in the pot
 
 Fry the rice and the vermicelli well using the ghee on `medium heat level` till the rice become dark yellow a bit before adding the hot water.
