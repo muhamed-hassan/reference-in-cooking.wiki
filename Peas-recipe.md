@@ -3,7 +3,7 @@
   - peeled cubes of carrots
   - cubes of peeled onions
   - raw tomatoes sauce
-  - ghee
+  - 1 spoon of ghee
   - salt
   - black pepper
   - slices of chili pepper 🌶 **`upon need`** **
