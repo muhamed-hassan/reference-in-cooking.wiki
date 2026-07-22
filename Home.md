@@ -49,7 +49,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 * [Ghee](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Ghee)
 
-### 2. The `next phase` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
+### 2. The `next phase` is preparing the meal via [kitchen tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
 
 ### 3. The `next phase` is using fire 🔥 through [gas-stove](https://en.wikipedia.org/wiki/Gas_stove) to cook the meal properly.
 
