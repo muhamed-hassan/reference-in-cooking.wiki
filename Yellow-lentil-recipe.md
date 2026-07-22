@@ -1,7 +1,7 @@
 * Ingredients:
   - washed yellow lentil
   - cubes of peeled garlic
-  - ghee
+  - 1 spoon of ghee
   - salt
   - slices of chili pepper 🌶 **`upon need`** **
   - fill the water by 75% of the pot that insures covering the lentil well
