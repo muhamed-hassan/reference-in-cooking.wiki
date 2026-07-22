@@ -1,4 +1,4 @@
-* [Instructions to cook pieces of meat or poultry](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Instructions-to-cook-pieces-of-meat-or-poultry)
+* [General instructions to cook pieces of meat or poultry](https://github.com/muhamed-hassan/reference-in-cooking/wiki/General-instructions-to-cook-pieces-of-meat-or-poultry)
 
 * Ground meat
   - [Recipe 1](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-1-of-ground-meat)
