@@ -2,7 +2,7 @@
   - slices of okra
   - cubes of peeled garlic
   - raw tomato sauce
-  - ghee
+  - 1 spoon of ghee
   - salt
   - black pepper
   - slices of chili pepper 🌶 **`upon need`** **
