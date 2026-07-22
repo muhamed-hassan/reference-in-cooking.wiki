@@ -47,7 +47,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 * [Water](https://en.wikipedia.org/wiki/Water) 💧
 
-* [Ghee](https://en.wikipedia.org/wiki/Ghee)
+* [Ghee](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Ghee)
 
 ### 2. The `next phase` is preparing the meal via [kitchen](https://en.wikipedia.org/wiki/Kitchen) [tools](https://en.wikipedia.org/wiki/Kitchenware) as knives 🔪.
 
