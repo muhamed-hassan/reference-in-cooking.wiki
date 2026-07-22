@@ -3,6 +3,7 @@
   - cubes of peeled onions
   - salt
   - black pepper
+  - 1 spoon of ghee
   - wheat flour
   - eggs 🥚
   - slices of chili pepper 🌶 **`upon need`** **
@@ -12,8 +13,8 @@
 
 * Heat 🔥 the oven for **10 minutes** before putting the baking tray
 
-* Add an appropriate amount of liquid ghee at the bottom of the baking tray
-  - make sure the liquid ghee covers the entire bottom of the baking tray
+* Add ghee at the bottom of the baking tray
+  - make sure the it covers the entire bottom of the baking tray
 
 * Add the mixed ingredients into the baking tray
 
