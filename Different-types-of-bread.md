@@ -19,4 +19,3 @@
 
 ![Waldorf-Turkey-Pitas-Recipe-Turkey-Waldorf-Pita-Easy-Turkey-Pitas-3](https://github.com/user-attachments/assets/6bfd1014-442b-46ac-a4fe-e57e8e881c1e)
 
-![images-1](https://github.com/user-attachments/assets/c1fbcfca-f525-43e5-b067-f2c2de5f6fcd)
