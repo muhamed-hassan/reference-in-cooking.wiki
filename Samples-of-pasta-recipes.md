@@ -5,11 +5,11 @@
 * boil the pasta in water till it becomes well cooked, then drain its water via the drainer
 
 * prepare the tomato sauce 🍅 (cook it well on `medium heat level` based on your personal preferences):
-    - raw [tomato 🍅](https://en.wikipedia.org/wiki/Tomato) sauce
-    - cubes of peeled [garlic](https://en.wikipedia.org/wiki/Garlic)
-    - [ghee](https://en.wikipedia.org/wiki/Ghee)
-    - [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
-    - [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+    - raw tomato 🍅 sauce
+    - cubes of peeled garlic
+    - 1 spoon of ghee
+    - salt
+    - black pepper
 
 * mix both cooked pasta with the cooked tomato sauce
 
@@ -18,13 +18,13 @@
 Prepare the ground-meat as below before being added to the pasta later.
 
 ### Ingredients: `it takes around 1 hour on fire 🔥`
-  * [`ground-meat`](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Meats-section#ground)
-  * cubes of peeled [onions](https://en.wikipedia.org/wiki/Onion) or [garlic](https://en.wikipedia.org/wiki/Garlic)
-  * slices of [chili pepper 🌶](https://en.wikipedia.org/wiki/Chili_pepper) **`upon need`** **
-  * raw [tomato](https://en.wikipedia.org/wiki/Tomato) sauce 🍅
-  * [ghee](https://en.wikipedia.org/wiki/Ghee)
-  * [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt)
-  * [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+  * ground meat
+  * cubes of peeled onions or garlic
+  * slices of chili pepper 🌶 **`upon need`** **
+  * raw tomato sauce 🍅
+  * 1 spoon of ghee
+  * salt
+  * black pepper
 
 ***
 ***
@@ -33,16 +33,16 @@ Prepare the ground-meat as below before being added to the pasta later.
     
 Make sure the cooking-water is get dried well via [evaporation](https://en.wikipedia.org/wiki/Evaporation) on `high heat level` while the pot is uncovered upon need.
 
-* fry the pasta using some [ghee](https://en.wikipedia.org/wiki/Ghee) till it becomes brown
+* fry the pasta using 1 spoon of ghee till it becomes brown a bit
 
 * fill the pot with water till it reaches the pasta's level
 
-* add [salt](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Salt) and [black pepper](https://en.wikipedia.org/wiki/Black_pepper)
+* add salt and black pepper
 
 * cook it on `low heat level`
 
 * Finalization:
-  - squeeze some [lemon](https://en.wikipedia.org/wiki/Lemon) or [lime](https://en.wikipedia.org/wiki/Lime_(fruit)) based on your preference
+  - squeeze some lemon or lime based on your preference
 
 ***
 ***
