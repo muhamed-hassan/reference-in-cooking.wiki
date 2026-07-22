@@ -2,7 +2,7 @@
   - cubes of chicken breast
   - cubes of peeled onions
   - cubes of tomatoes
-  - ghee
+  - 1 spoon of ghee
   - salt
   - black pepper
   - slices of chili pepper 🌶 **`upon need`** **
