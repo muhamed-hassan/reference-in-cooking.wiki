@@ -32,6 +32,14 @@ First of all, do not forget to:
 
 ![kurukahveci-mehmet-efendi-turkish-coffee-500g-1764-oz-ated-coffee-rich-aroma-and-bold](https://github.com/user-attachments/assets/a810c85b-5098-42e0-ac17-1d6bcf73135a)
 
+## Instant coffee (plain or with additions):
+
+![nescafe3in124_2048x](https://github.com/user-attachments/assets/c7608ccb-e863-4d4a-bb90-7e353bc9c812)
+
+![GFM-102360-2_1024x](https://github.com/user-attachments/assets/2ac37ac2-f25f-42f2-81b7-9041c2d0e1d4)
+
+![Nescafe](https://github.com/user-attachments/assets/b3f2b0a8-fdf9-41b2-83f1-abc881f79b9f)
+
 ## Tea:
 
 ![The-Best-Electric-Kettle-11042018_V1](https://github.com/user-attachments/assets/be3b9c38-dbf6-4b16-b5a4-cef912bb0432)
@@ -41,14 +49,6 @@ First of all, do not forget to:
 ![88_Lipton-Yellow-Label-Black-Tea](https://github.com/user-attachments/assets/d918a36b-0c9b-4ff8-abd2-448a1bf7b9a0)
 
 ![Kari_ceramics_handmade_pottery_all_ceramic_mugs](https://github.com/user-attachments/assets/f456d9e0-0b74-444e-84ee-8f5ed97206c1)
-
-## Nescafe (3x1):
-
-![nescafe3in124_2048x](https://github.com/user-attachments/assets/c7608ccb-e863-4d4a-bb90-7e353bc9c812)
-
-![GFM-102360-2_1024x](https://github.com/user-attachments/assets/2ac37ac2-f25f-42f2-81b7-9041c2d0e1d4)
-
-![Nescafe](https://github.com/user-attachments/assets/b3f2b0a8-fdf9-41b2-83f1-abc881f79b9f)
 
 ## Cocoa with milk:
 
