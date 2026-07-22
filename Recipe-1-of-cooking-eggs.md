@@ -2,7 +2,7 @@
   - Ingredients:
     - cubes of tomatoes
     - cubes of peeled onions
-    - ghee
+    - 1 spoon of ghee
     - salt
     - black pepper
     - slices of chili pepper 🌶 **`upon need`** **
