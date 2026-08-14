@@ -95,6 +95,10 @@ First of all, do not forget to:
 
 ![NiPBPhov-1280](https://github.com/user-attachments/assets/7ae0cd92-5d23-4a15-b56c-57a93a0d22fa)
 
-# Grape
+# Grape:
 
 ![greengrapes](https://github.com/user-attachments/assets/5da749d0-3606-4eb5-ad12-58122c7c4a15)
+
+# Honey:
+
+![6828-webp](https://github.com/user-attachments/assets/0ffa311c-d656-41b7-aca3-4cc4223da1e8)
