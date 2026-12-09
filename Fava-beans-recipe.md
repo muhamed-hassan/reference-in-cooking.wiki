@@ -1,4 +1,12 @@
-# Cooking raw cooked fava beans:
+# Cooking fava beans:
+
+* Prepare the fava beans:
+  - soak it for 24 hours.
+    - wash it well after the 24 hours.
+    - add fresh water by 80% to the pot that containing it before cooking. 
+  - cook it on a `high heat level` while the pot is covered to increase the [pressure](https://en.wikipedia.org/wiki/Pressure) of the [thermal energy](https://en.wikipedia.org/wiki/Thermal_energy) inside the food, hence it'll be cooked well.
+    - check it every 15 minutes.
+    - add water if you felt the pot get dried a bit.
 
 * Prepare the tomatoes sauce:
   - Ingredients:
