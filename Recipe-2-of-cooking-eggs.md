@@ -1,6 +1,5 @@
 * Ingredients:
   - cubes of tomatoes
-  - cubes of peeled onions
   - salt
   - black pepper
   - 1 spoon of ghee
