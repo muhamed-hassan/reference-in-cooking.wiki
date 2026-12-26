@@ -62,7 +62,7 @@ Before you start cooking, prepare the raw materials (diced or sliced washed vege
 
 * [Samples of vegetarian recipes](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Samples-of-vegetarian-recipes)
 
-* [The safe way ✅ of cooking eggs 🥚 without having bad smell](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
+* [How to cook eggs 🥚?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/How-to-cook-eggs%3F)
 
 * [Cooking any kind of meat 🥩 or poultry 🍗](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-meat-or-poultry-recipe)
 
