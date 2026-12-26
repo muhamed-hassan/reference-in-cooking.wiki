@@ -6,8 +6,6 @@
 
 ![What-Is-Chaos-Cooking-TikToks-Latest-Obsession-FT-BLOG0723-be130eb8cffe400eb13ccfbe47de733a](https://github.com/user-attachments/assets/b0164188-9022-4731-b0fb-35ba2e17abec)
 
-![Home-cooking](https://github.com/user-attachments/assets/e4e68252-45c6-4a98-acb1-91b6ccdf67ea)
-
 ***
 
 # [How to do shopping 🛒 from the grocery stores?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Shopping-from-the-grocery-stores)
