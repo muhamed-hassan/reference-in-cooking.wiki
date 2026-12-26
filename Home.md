@@ -4,6 +4,14 @@
 
 ![What-Is-Chaos-Cooking-TikToks-Latest-Obsession-FT-BLOG0723-be130eb8cffe400eb13ccfbe47de733a](https://github.com/user-attachments/assets/b0164188-9022-4731-b0fb-35ba2e17abec)
 
+![types-of-cooking](https://github.com/user-attachments/assets/8a1cd751-4883-4fcc-8462-5d95d9985a00)
+
+![image png_](https://github.com/user-attachments/assets/a2160ec3-cc3b-41ff-b72a-76ae29b9ddb6)
+
+![GettyImages-1469](https://github.com/user-attachments/assets/1426046a-00f3-49c5-87b4-7c0a97af3e9e)
+
+![kitchen-bench](https://github.com/user-attachments/assets/6f387591-679e-4374-a2eb-da7f71fa3f12)
+
 ***
 
 # [How to do shopping 🛒 from the grocery stores?](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Shopping-from-the-grocery-stores)
