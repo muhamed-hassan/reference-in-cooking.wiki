@@ -17,9 +17,5 @@
 ***
 ***
 
-# Recommended recipes:
-
-* [Recipe 1](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-1-of-cooking-eggs)
-
-* [Recipe 2](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recipe-2-of-cooking-eggs)
+[Recommended recipe of cooking eggs.](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Recommended-recipe-of-cooking-eggs)
 
